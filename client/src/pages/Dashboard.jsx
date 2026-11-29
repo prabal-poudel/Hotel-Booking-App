@@ -34,7 +34,7 @@
 import React, { useState, useEffect } from 'react'
 import Hotelregistrationform from '../components/Hotelregistrationform'
 
-const API = 'https://hotel-booking-app-x553.onrender.com'
+const API = 'https://hotel-booking-app-as25.onrender.com'
 
 const Dashboard = () => {
   const [isModelopen, setIsmodelopen] = useState(false)
