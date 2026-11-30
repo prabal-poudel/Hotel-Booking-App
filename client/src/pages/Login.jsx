@@ -29,7 +29,7 @@ const Login = () => {
       localStorage.setItem('user', JSON.stringify(data.user));
 
       alert ('login successfull!');
-      window.location.reload();
+      window.location.href = '/hotelsearch';
     } catch (error) {
       setError(error.message);
     }

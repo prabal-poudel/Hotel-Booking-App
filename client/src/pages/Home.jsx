@@ -1,16 +1,17 @@
 import React from 'react'
 import Hero from '../components/Hero'
 import HotelCard from '../components/HotelCard'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 
 const Home = () => {
+  const navigate = useNavigate()
   return (
     <>
         <Hero />
         <p className='text-green-300 font-bold text-3xl p-2'>Curated for you</p>
         <div className='p-1 m-2 flex justify-between'>
         <h1 className='text-2xl text-amber-300 font-bold italic '>Places you’ll want to tell people about</h1>
-        <button className='bg-blue-500 p-3  text-white rounded-3xl'>Search all Hotels</button>
+        <button onClick={() => navigate('/hotelsearch')} className='bg-blue-500 p-3  text-white rounded-3xl cursor-pointer'>Search all Hotels</button>
         </div>
         <div>
           <p className='ml-4 font-bold text-gray-500'>highlighted exceptional stays</p>

@@ -148,10 +148,7 @@ const Navbar = () => {
                         </button>
                     ) : (
                         <button
-                            onClick={() => {
-                                window.location.reload();
-                                navigate("/login");
-                            }}
+                            onClick={() => navigate("/login")}
                             className="bg-black text-white px-8 py-2.5 rounded-full text-base cursor-pointer"
                         >
                             Log in
